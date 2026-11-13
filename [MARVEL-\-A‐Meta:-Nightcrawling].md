@@ -1,7 +1,5 @@
 # Marvel / A-Meta: Nightcrawler's Nightcrawling
 
-<img width="1358" height="1920" alt="image" src="https://github.com/user-attachments/assets/1b3c2ba7-45db-42ea-8d15-9811dffadade" />
-
 ## Moveset:
 
 ### 1. Three-Prong Poke [1]
