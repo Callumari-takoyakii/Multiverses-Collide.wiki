@@ -1,4 +1,4 @@
-# Demon Slayer / Technique: Rui's Filukinesis
+# Demon Slayer / A-Technique: Rui's Filukinesis
 
 ## Moveset:
 
