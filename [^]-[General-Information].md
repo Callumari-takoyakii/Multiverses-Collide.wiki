@@ -14,8 +14,8 @@ Items that grant players powers will utilise 3 binds which combine together in s
 - For example, a sequence [Bind 1], [Bind 2], [Bind 3] will make the player use an ability.
 
 ### Devil Fruits
-Added Devil Fruits will typically use the default Origins binds, Primary and Secondary, allowing for wide-spread use across powers.
-- However, Devil Fruits that have more than 2 binds will either rely on a third bind for sequences.
+Added Devil Fruits will typically use up to 3 added binds, allowing for wide-spread use across powers.
+- They don't overlap [By default] with Item and Power keybinds.
 - Some Devil Fruit powers are exceptions to the rule, and will utilise 5+ binds like a typical Power.
 
 ### Powers [Quirks, Cursed Techniques, Devils, etc.]
